@@ -1,0 +1,24 @@
+1. Gọi AI với open router:
+	- Cần lấy open router api key:
+		key: 
+	- Lấy based url của api:
+		https://openrouter.ai/api/v1
+		test: https://openrouter.ai/api/v1/chat/completions
+	- Lấy model: openai/gpt-4o-mini
+
+
+2. Gọi AI với Open AI: (Đăng ký tài khoản - phải có thẻ thanh toán quốc tế)
+	- key: 
+	- model: gpt-4o-mini
+	- based url: https://api.openai.com/v1/chat/completions
+	
+3. Gọi với Gemini:
+	- API key: 
+	- based url: https://generativelanguage.googleapis.com/v1beta
+	- model: gemini-2.5-flash:generateContent
+
+4. Gọi với 9Router:
+	- based url: https://api.9router.com/v1/chat/completions
+	- model: gemini-2.5-flash
+	- api key: 
+	
